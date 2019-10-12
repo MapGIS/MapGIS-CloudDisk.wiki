@@ -74,6 +74,8 @@ If FTP command failed.
 
 ### 22
 If HTTP response header was bad or unexpected.
+1. 服务器上的磁盘不够，导致无法下载
+1. 服务器上该文件并不存在，或者已经被人为操作删除
 
 ### 23
 If too many redirects occurred.
